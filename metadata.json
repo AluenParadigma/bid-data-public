@@ -1,10 +1,10 @@
 {
   "source": "BID for the Americas",
   "endpoint": "https://bidfa-admin.connectamericas.com/items/tenders",
-  "extracted_at": "2026-12-16T18:57:32Z",
+  "extracted_at": "2026-12-16T19:05:52Z",
   "filters": {
     "status": "approved",
-    "date_close_gte": "2026-12-16T18:57:32Z"
+    "date_close_gte": "2026-12-16T19:05:52Z"
   },
   "total_records": 94,
   "limit_requested": 501,
